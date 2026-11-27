@@ -2,7 +2,7 @@
 
 This repository contains various Python practice files, mini-projects, and code samples. It is a collection of scripts and examples written while learning and exploring Python programming.
 
----
+----
 
 ## 📁 Repository Contents
 
